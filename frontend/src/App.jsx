@@ -1,3 +1,6 @@
+import { useState } from 'react'
+import AuthScreen from './components/AuthScreen'
+import Dashboard from './components/Dashboard'
 import './App.css'
 
 const features = [
@@ -49,6 +52,35 @@ function Logo() {
 }
 
 function App() {
+  const [view, setView] = useState('home')
+  const [token, setToken] = useState(null)
+  const [user, setUser] = useState(null)
+
+  function handleAuthenticated(accessToken, currentUser) {
+    setToken(accessToken)
+    setUser(currentUser)
+    setView('dashboard')
+  }
+
+  function handleLogout() {
+    setToken(null)
+    setUser(null)
+    setView('home')
+  }
+
+  if (view === 'auth') {
+    return (
+      <AuthScreen
+        onAuthenticated={handleAuthenticated}
+        onBack={() => setView('home')}
+      />
+    )
+  }
+
+  if (view === 'dashboard' && token && user) {
+    return <Dashboard user={user} token={token} onLogout={handleLogout} />
+  }
+
   return (
     <main id="home">
       <nav className="navbar">
@@ -60,7 +92,7 @@ function App() {
           <a href="#about">About</a>
         </div>
 
-        <a href="#start" className="nav-button">Get Started <span>↗</span></a>
+        <button type="button" className="nav-button" onClick={() => setView("auth")}>Get Started <span>↗</span></button>
       </nav>
 
       <section className="hero">
@@ -86,9 +118,9 @@ function App() {
           </p>
 
           <div className="hero-actions" id="start">
-            <a href="#features" className="primary-button">
+            <button type="button" className="primary-button" onClick={() => setView('auth')}>
               Explore DAYVERSE <span>↗</span>
-            </a>
+            </button>
             <a href="#experience" className="secondary-button">
               Discover the experience <span>↓</span>
             </a>

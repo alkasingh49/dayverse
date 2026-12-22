@@ -586,3 +586,490 @@ footer p {
     gap: 15px;
   }
 }
+
+/* DAYVERSE authentication and dashboard */
+button {
+  font: inherit;
+  cursor: pointer;
+}
+
+.auth-page {
+  min-height: 100vh;
+  padding: 35px 8%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  background:
+    radial-gradient(circle at 50% 35%, #5433A530, transparent 38%),
+    #0B1020;
+}
+
+.auth-back {
+  position: absolute;
+  top: 35px;
+  left: 8%;
+  background: transparent;
+  border: 0;
+  color: #A7B0C4;
+  font-size: 13px;
+}
+
+.auth-card {
+  width: min(100%, 440px);
+  padding: 42px;
+  border: 1px solid #FFFFFF18;
+  border-radius: 20px;
+  background: #141B2D;
+  box-shadow: 0 25px 80px #0005;
+}
+
+.auth-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #F8FAFC;
+}
+
+.auth-brand span {
+  color: #22D3EE;
+}
+
+.auth-eyebrow {
+  display: block;
+  margin-top: 30px;
+  color: #A78BFA;
+  font-size: 10px;
+  letter-spacing: 1.6px;
+  font-weight: 700;
+}
+
+.auth-card h1,
+.dashboard-welcome h1 {
+  margin: 12px 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: clamp(30px, 5vw, 42px);
+  letter-spacing: -1.5px;
+}
+
+.auth-description,
+.dashboard-welcome p {
+  color: #A7B0C4;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.auth-card form {
+  display: flex;
+  flex-direction: column;
+  margin-top: 28px;
+}
+
+.auth-card label {
+  margin: 15px 0 8px;
+  color: #CBD5E1;
+  font-size: 12px;
+}
+
+.auth-card input {
+  width: 100%;
+  padding: 14px;
+  border: 1px solid #FFFFFF20;
+  border-radius: 9px;
+  outline: none;
+  background: #0B1020;
+  color: white;
+  font-size: 13px;
+}
+
+.auth-card input:focus {
+  border-color: #8B5CF6;
+}
+
+.auth-submit {
+  margin-top: 25px;
+  padding: 14px;
+  border: 0;
+  border-radius: 9px;
+  background: linear-gradient(110deg, #7654F6, #4F8CFB);
+  color: white;
+  font-weight: 700;
+}
+
+.auth-submit:disabled {
+  opacity: .65;
+  cursor: wait;
+}
+
+.auth-error {
+  margin-top: 14px;
+  color: #FDA4AF;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.auth-switch {
+  margin-top: 25px;
+  text-align: center;
+  color: #A7B0C4;
+  font-size: 12px;
+}
+
+.auth-switch button {
+  margin-left: 6px;
+  border: 0;
+  background: transparent;
+  color: #A78BFA;
+  font-weight: 700;
+}
+
+.dashboard-page {
+  min-height: 100vh;
+  background:
+    radial-gradient(circle at 80% 10%, #5433A51A, transparent 30%),
+    #0B1020;
+}
+
+.dashboard-header {
+  min-height: 78px;
+  padding: 0 8%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid #FFFFFF12;
+}
+
+.logout-button {
+  padding: 10px 16px;
+  border: 1px solid #FFFFFF25;
+  border-radius: 8px;
+  background: transparent;
+  color: #CBD5E1;
+  font-size: 12px;
+}
+
+.dashboard-content {
+  width: min(1100px, 84%);
+  margin: 0 auto;
+  padding: 65px 0 30px;
+}
+
+.dashboard-welcome .auth-eyebrow {
+  margin-top: 0;
+}
+
+.dashboard-welcome h1 {
+  font-size: clamp(36px, 5vw, 54px);
+}
+
+.profile-strip {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 35px 0 65px;
+  padding: 18px;
+  border: 1px solid #FFFFFF18;
+  border-radius: 13px;
+  background: #141B2D;
+}
+
+.profile-avatar {
+  width: 43px;
+  height: 43px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #7654F6, #22D3EE);
+  font-weight: 700;
+}
+
+.profile-strip strong,
+.profile-strip div:nth-child(2) span {
+  display: block;
+  font-size: 12px;
+}
+
+.profile-strip div:nth-child(2) span {
+  margin-top: 5px;
+  color: #8794AE;
+  font-size: 10px;
+}
+
+.profile-status {
+  margin-left: auto;
+  color: #6EE7B7;
+  font-size: 11px;
+}
+
+.dashboard-section-title {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  margin-bottom: 25px;
+}
+
+.dashboard-section-title .auth-eyebrow {
+  margin: 0;
+}
+
+.dashboard-section-title h2 {
+  margin: 8px 0 0;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 27px;
+}
+
+.dashboard-section-title > span {
+  color: #8794AE;
+  font-size: 11px;
+}
+
+.dashboard-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.dashboard-module {
+  position: relative;
+  padding: 27px;
+  border: 1px solid #FFFFFF18;
+  border-radius: 15px;
+  background: #141B2D;
+  transition: transform .2s, border-color .2s;
+}
+
+.dashboard-module:hover {
+  transform: translateY(-4px);
+  border-color: #8B5CF655;
+}
+
+.dashboard-module h3 {
+  margin: 20px 0 8px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 19px;
+}
+
+.dashboard-module p {
+  min-height: 42px;
+  color: #A7B0C4;
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.module-status {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 7px 10px;
+  border-radius: 20px;
+  background: #8B5CF61A;
+  color: #C4B5FD;
+  font-size: 10px;
+}
+
+.dashboard-footer {
+  margin-top: 65px;
+  color: #71809C;
+  text-align: center;
+  font-size: 11px;
+}
+
+@media (max-width: 700px) {
+  .auth-card {
+    padding: 28px 22px;
+  }
+
+  .dashboard-content {
+    width: 88%;
+    padding-top: 40px;
+  }
+
+  .dashboard-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .profile-strip {
+    flex-wrap: wrap;
+    margin-bottom: 45px;
+  }
+
+  .profile-status {
+    width: 100%;
+    margin-left: 57px;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
+
+/* DAYVERSE - My Day */
+.module-clickable {
+  cursor: pointer;
+  transition: transform 180ms ease, border-color 180ms ease;
+}
+.module-clickable:hover {
+  transform: translateY(-4px);
+  border-color: rgba(167, 139, 250, 0.65);
+}
+.module-clickable:focus-visible {
+  outline: 2px solid #a78bfa;
+  outline-offset: 4px;
+}
+.my-day-page {
+  width: min(760px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 45px 0 80px;
+}
+.my-day-back {
+  border: 0;
+  background: transparent;
+  color: #b9b4d0;
+  cursor: pointer;
+  font: inherit;
+  margin-bottom: 35px;
+}
+.my-day-heading h1 {
+  font-size: clamp(42px, 7vw, 66px);
+  margin: 12px 0;
+}
+.my-day-heading p {
+  color: #aaa5c1;
+  margin-bottom: 30px;
+}
+.my-day-progress,
+.my-day-form,
+.my-day-task,
+.my-day-empty {
+  background: rgba(255,255,255,0.045);
+  border: 1px solid rgba(255,255,255,0.09);
+  border-radius: 16px;
+  padding: 20px;
+}
+.my-day-progress-info,
+.my-day-list-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  color: #e9e5fa;
+}
+.my-day-progress-info span,
+.my-day-list-heading span {
+  color: #aaa5c1;
+  font-size: 13px;
+}
+.my-day-progress-track {
+  height: 7px;
+  background: rgba(255,255,255,0.1);
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 16px;
+}
+.my-day-progress-track div {
+  height: 100%;
+  background: linear-gradient(90deg, #8b5cf6, #22d3ee);
+  border-radius: inherit;
+  transition: width 200ms ease;
+}
+.my-day-form {
+  display: grid;
+  gap: 12px;
+  margin-top: 20px;
+}
+.my-day-form label {
+  color: #eeeafa;
+  font-weight: 600;
+}
+.my-day-form input,
+.my-day-form textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 14px;
+  border-radius: 10px;
+  border: 1px solid rgba(255,255,255,0.13);
+  background: rgba(10,8,28,0.65);
+  color: white;
+  font: inherit;
+  resize: vertical;
+}
+.my-day-form button {
+  justify-self: start;
+  border: 0;
+  border-radius: 10px;
+  padding: 12px 20px;
+  background: linear-gradient(110deg, #8b5cf6, #6366f1);
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+.my-day-form button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+.my-day-list-heading {
+  align-items: center;
+  margin: 30px 0 14px;
+}
+.my-day-list-heading h2 {
+  margin: 0;
+  font-size: 21px;
+}
+.my-day-task-list {
+  display: grid;
+  gap: 10px;
+}
+.my-day-task {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+}
+.my-day-task-label {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  min-width: 0;
+  color: #eeeafa;
+}
+.my-day-task-label input {
+  margin-top: 4px;
+  accent-color: #a78bfa;
+}
+.my-day-task-label span {
+  display: grid;
+  gap: 5px;
+  overflow-wrap: anywhere;
+}
+.my-day-task-label small {
+  color: #aaa5c1;
+}
+.my-day-task-label .task-done {
+  text-decoration: line-through;
+  opacity: 0.55;
+}
+.my-day-delete {
+  border: 0;
+  background: transparent;
+  color: #f0a2b4;
+  cursor: pointer;
+  padding: 8px;
+}
+.my-day-empty {
+  text-align: center;
+  color: #aaa5c1;
+}
+.my-day-empty > span {
+  color: #a78bfa;
+  font-size: 28px;
+}
+.my-day-empty h3 {
+  color: #eeeafa;
+}
+.my-day-error {
+  color: #fca5a5;
+  margin-top: 12px;
+}

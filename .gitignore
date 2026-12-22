@@ -11,3 +11,12 @@ venv/
 .DS_Store
 .idea/
 .vscode/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
+# Python coverage
+.coverage
+htmlcov/
